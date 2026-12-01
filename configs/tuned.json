@@ -1,0 +1,145 @@
+{
+  "objective": "mrr@10, 5-fold CV on the dev set; ties within 0.005 go to fewer changed defaults",
+  "searched": 96,
+  "seconds": 132.9,
+  "default_dev": {
+    "mrr@10": 0.5791,
+    "recall@5": 0.6911,
+    "hit@1": 0.4715
+  },
+  "winner_dev": {
+    "mrr@10": 0.6309,
+    "recall@5": 0.7967,
+    "hit@1": 0.5041
+  },
+  "overrides": {
+    "doc_expansion": true,
+    "fusion_weights": [
+      1.5,
+      1.0
+    ],
+    "reranker_features": "extended"
+  },
+  "leaderboard": [
+    {
+      "dev_mrr@10": 0.6309,
+      "changes": 3,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.5,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 1.0,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6309,
+      "changes": 4,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.5,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 3.0,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6269,
+      "changes": 4,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.5,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 0.3,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6266,
+      "changes": 3,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 0.3,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6265,
+      "changes": 3,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.5
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 1.0,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6264,
+      "changes": 3,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 1.0,
+      "rerank_depth": 30
+    },
+    {
+      "dev_mrr@10": 0.6264,
+      "changes": 4,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 3.0,
+      "rerank_depth": 30
+    },
+    {
+      "dev_mrr@10": 0.626,
+      "changes": 4,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 0.3,
+      "rerank_depth": 30
+    },
+    {
+      "dev_mrr@10": 0.6257,
+      "changes": 2,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 1.0,
+      "rerank_depth": 20
+    },
+    {
+      "dev_mrr@10": 0.6257,
+      "changes": 3,
+      "doc_expansion": true,
+      "fusion_weights": [
+        1.0,
+        1.0
+      ],
+      "reranker_features": "extended",
+      "reranker_c": 3.0,
+      "rerank_depth": 20
+    }
+  ]
+}

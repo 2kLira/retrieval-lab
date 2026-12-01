@@ -1,0 +1,1617 @@
+[
+ {
+  "id": "q01",
+  "question": "¿En cuánto tiempo me regresan un traje si lo dejo en tintorería normal?",
+  "top5": [
+   "02-precios-y-pagos#01.0",
+   "01-politicas-de-servicio#01.0",
+   "10-clientes-empresariales#00.0",
+   "03-manchas-y-tratamientos#04.0",
+   "01-politicas-de-servicio#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   6.282260894775391,
+   0.5714975595474243,
+   0.9469805955886841,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q02",
+  "question": "Necesito mi saco para mañana, ¿cuánto más me cobran por urgencia?",
+  "top5": [
+   "02-precios-y-pagos#01.0",
+   "07-reclamaciones-y-danos#01.0",
+   "06-entregas-a-domicilio#01.0",
+   "08-maquinaria-y-mantenimiento#03.0",
+   "11-personal-y-turnos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   5.658309459686279,
+   0.49161070585250854,
+   0.8601618409156799,
+   0.4
+  ]
+ },
+ {
+  "id": "q03",
+  "question": "¿Me reciben una chamarra que se calienta con batería?",
+  "top5": [
+   "01-politicas-de-servicio#02.0",
+   "04-prendas-delicadas#02.0",
+   "03-manchas-y-tratamientos#01.0",
+   "03-manchas-y-tratamientos#02.0",
+   "05-recepcion-y-etiquetado#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   8.096735954284668,
+   0.6983504295349121,
+   0.9366021752357483,
+   0.5
+  ]
+ },
+ {
+  "id": "q04",
+  "question": "No me gustó cómo quedó planchada mi camisa, ¿qué puedo hacer?",
+  "top5": [
+   "01-politicas-de-servicio#03.0",
+   "02-precios-y-pagos#00.0",
+   "12-inventario-e-insumos#02.0",
+   "04-prendas-delicadas#01.0",
+   "04-prendas-delicadas#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.2,
+   7.559879302978516,
+   0.6320984363555908,
+   0.9146623611450195,
+   0.6
+  ]
+ },
+ {
+  "id": "q05",
+  "question": "¿Qué pasa con la ropa que nadie pasa a recoger?",
+  "top5": [
+   "01-politicas-de-servicio#04.0",
+   "09-seguridad-y-quimicos#02.0",
+   "06-entregas-a-domicilio#02.0",
+   "12-inventario-e-insumos#05.0",
+   "08-maquinaria-y-mantenimiento#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   6.145966529846191,
+   0.6911356449127197,
+   0.7577884197235107,
+   0.25
+  ]
+ },
+ {
+  "id": "q06",
+  "question": "¿Puedo dejar ropa nueva un domingo?",
+  "top5": [
+   "01-politicas-de-servicio#05.0",
+   "01-politicas-de-servicio#00.0",
+   "11-personal-y-turnos#01.0",
+   "05-recepcion-y-etiquetado#02.0",
+   "02-precios-y-pagos#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   5.819772243499756,
+   0.561271071434021,
+   0.8853816986083984,
+   0.5
+  ]
+ },
+ {
+  "id": "q07",
+  "question": "¿Cuál es el mínimo de peso para lavar por kilo y cuánto cuesta?",
+  "top5": [
+   "02-precios-y-pagos#00.0",
+   "02-precios-y-pagos#01.0",
+   "06-entregas-a-domicilio#01.0",
+   "12-inventario-e-insumos#02.0",
+   "10-clientes-empresariales#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.2,
+   12.361411094665527,
+   0.801863431930542,
+   0.9855473041534424,
+   0.8
+  ]
+ },
+ {
+  "id": "q08",
+  "question": "¿Cuánto sale limpiar un edredón king?",
+  "top5": [
+   "02-precios-y-pagos#01.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "01-politicas-de-servicio#01.0",
+   "04-prendas-delicadas#00.0",
+   "08-maquinaria-y-mantenimiento#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   9.011080741882324,
+   0.7599062323570251,
+   0.9590479135513306,
+   0.75
+  ]
+ },
+ {
+  "id": "q09",
+  "question": "¿Puedo pagar con cheque?",
+  "top5": [
+   "02-precios-y-pagos#02.0",
+   "06-entregas-a-domicilio#03.0",
+   "02-precios-y-pagos#00.0",
+   "09-seguridad-y-quimicos#03.0",
+   "01-politicas-de-servicio#01.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.0,
+   8.242277145385742,
+   0.897910475730896,
+   0.9816059470176697,
+   1.0
+  ]
+ },
+ {
+  "id": "q10",
+  "question": "¿Tengo que pagar algo por adelantado si mi pedido es caro?",
+  "top5": [
+   "12-inventario-e-insumos#01.0",
+   "02-precios-y-pagos#03.0",
+   "02-precios-y-pagos#02.0",
+   "06-entregas-a-domicilio#03.0",
+   "01-politicas-de-servicio#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   4.501367092132568,
+   0.584786057472229,
+   0.8544076681137085,
+   0.25
+  ]
+ },
+ {
+  "id": "q11",
+  "question": "Se me olvidó pedir mi CFDI el mes pasado, ¿todavía me lo pueden hacer?",
+  "top5": [
+   "01-politicas-de-servicio#04.0",
+   "07-reclamaciones-y-danos#00.0",
+   "12-inventario-e-insumos#01.0",
+   "02-precios-y-pagos#04.0",
+   "11-personal-y-turnos#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.14285714285714285,
+   7.229531764984131,
+   0.5468859672546387,
+   0.8782492280006409,
+   0.2857142857142857
+  ]
+ },
+ {
+  "id": "q12",
+  "question": "¿Qué gano si soy cliente frecuente?",
+  "top5": [
+   "10-clientes-empresariales#04.0",
+   "10-clientes-empresariales#02.0",
+   "10-clientes-empresariales#01.0",
+   "07-reclamaciones-y-danos#00.0",
+   "05-recepcion-y-etiquetado#03.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.75,
+   1.7022895812988281,
+   0.5508924722671509,
+   0.836682140827179,
+   0.25
+  ]
+ },
+ {
+  "id": "q13",
+  "question": "¿Por qué no hay que meter a la secadora una prenda con una mancha que no sabemos qué es?",
+  "top5": [
+   "03-manchas-y-tratamientos#00.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "04-prendas-delicadas#01.0",
+   "01-politicas-de-servicio#02.0",
+   "03-manchas-y-tratamientos#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   6.644252777099609,
+   0.6279631853103638,
+   0.9110828638076782,
+   0.6
+  ]
+ },
+ {
+  "id": "q14",
+  "question": "Se me cayó merlot en una blusa de lana, ¿cómo lo quitan?",
+  "top5": [
+   "03-manchas-y-tratamientos#04.0",
+   "03-manchas-y-tratamientos#05.0",
+   "04-prendas-delicadas#01.0",
+   "04-prendas-delicadas#00.0",
+   "03-manchas-y-tratamientos#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   4.6620283126831055,
+   0.5079467296600342,
+   0.8894513845443726,
+   0.2
+  ]
+ },
+ {
+  "id": "q15",
+  "question": "¿Se puede usar peróxido de hidrógeno en una mancha de sangre?",
+  "top5": [
+   "03-manchas-y-tratamientos#02.0",
+   "03-manchas-y-tratamientos#06.0",
+   "03-manchas-y-tratamientos#01.0",
+   "03-manchas-y-tratamientos#00.0",
+   "01-politicas-de-servicio#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   9.387356758117676,
+   0.8027160167694092,
+   0.9931219220161438,
+   0.4
+  ]
+ },
+ {
+  "id": "q16",
+  "question": "¿Cómo se quita el aceite que salpicó al freír?",
+  "top5": [
+   "03-manchas-y-tratamientos#03.0",
+   "09-seguridad-y-quimicos#04.0",
+   "03-manchas-y-tratamientos#00.0",
+   "03-manchas-y-tratamientos#06.0",
+   "03-manchas-y-tratamientos#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   6.935258865356445,
+   0.7939851880073547,
+   0.9865032434463501,
+   0.5
+  ]
+ },
+ {
+  "id": "q17",
+  "question": "¿La mancha de un bolígrafo de gel sale con alcohol?",
+  "top5": [
+   "03-manchas-y-tratamientos#04.0",
+   "03-manchas-y-tratamientos#02.0",
+   "10-clientes-empresariales#05.0",
+   "03-manchas-y-tratamientos#01.0",
+   "03-manchas-y-tratamientos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   17.486621856689453,
+   0.9626897573471069,
+   0.9859281778335571,
+   0.8
+  ]
+ },
+ {
+  "id": "q18",
+  "question": "Mis camisas blancas tienen manchas amarillas en las axilas, ¿cómo se tratan?",
+  "top5": [
+   "03-manchas-y-tratamientos#05.0",
+   "10-clientes-empresariales#05.0",
+   "03-manchas-y-tratamientos#01.0",
+   "03-manchas-y-tratamientos#02.0",
+   "02-precios-y-pagos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   16.394739151000977,
+   0.7716931104660034,
+   0.9449471831321716,
+   0.8333333333333334
+  ]
+ },
+ {
+  "id": "q19",
+  "question": "¿Por qué no se debe usar blanqueador en manchas de fierro oxidado?",
+  "top5": [
+   "03-manchas-y-tratamientos#06.0",
+   "03-manchas-y-tratamientos#02.0",
+   "03-manchas-y-tratamientos#01.0",
+   "10-clientes-empresariales#05.0",
+   "11-personal-y-turnos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.16666666666666666,
+   14.189298629760742,
+   0.8760066628456116,
+   0.988834798336029,
+   0.5
+  ]
+ },
+ {
+  "id": "q20",
+  "question": "¿A qué temperatura máxima se seca una blusa de seda?",
+  "top5": [
+   "04-prendas-delicadas#00.0",
+   "03-manchas-y-tratamientos#05.0",
+   "03-manchas-y-tratamientos#01.0",
+   "05-recepcion-y-etiquetado#01.0",
+   "10-clientes-empresariales#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   13.668811798095703,
+   0.7928857207298279,
+   0.9855422973632812,
+   0.8
+  ]
+ },
+ {
+  "id": "q21",
+  "question": "¿Por qué no se cuelga un suéter de cashmere?",
+  "top5": [
+   "04-prendas-delicadas#01.0",
+   "03-manchas-y-tratamientos#03.0",
+   "05-recepcion-y-etiquetado#01.0",
+   "06-entregas-a-domicilio#03.0",
+   "12-inventario-e-insumos#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.3333333333333333,
+   7.521309852600098,
+   0.8918555974960327,
+   0.9814589023590088,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q22",
+  "question": "¿Cuánto tarda la limpieza de una chamarra de cuero?",
+  "top5": [
+   "04-prendas-delicadas#02.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "12-inventario-e-insumos#01.0",
+   "11-personal-y-turnos#01.0",
+   "01-politicas-de-servicio#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   8.765056610107422,
+   0.6689952611923218,
+   0.9238097071647644,
+   0.75
+  ]
+ },
+ {
+  "id": "q23",
+  "question": "Me caso el próximo año, ¿cuánto tarda el servicio para mi vestido después de la boda?",
+  "top5": [
+   "04-prendas-delicadas#03.0",
+   "01-politicas-de-servicio#01.0",
+   "07-reclamaciones-y-danos#01.0",
+   "07-reclamaciones-y-danos#00.0",
+   "02-precios-y-pagos#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.125,
+   10.224523544311523,
+   0.6605767011642456,
+   0.9734789133071899,
+   0.375
+  ]
+ },
+ {
+  "id": "q24",
+  "question": "¿Cómo lavan un huipil bordado?",
+  "top5": [
+   "04-prendas-delicadas#04.0",
+   "10-clientes-empresariales#01.0",
+   "03-manchas-y-tratamientos#04.0",
+   "04-prendas-delicadas#05.0",
+   "08-maquinaria-y-mantenimiento#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   10.730049133300781,
+   0.812677264213562,
+   0.9676573276519775,
+   1.0
+  ]
+ },
+ {
+  "id": "q25",
+  "question": "Mi vestido tiene unas piedritas sueltas, ¿qué hacen con eso?",
+  "top5": [
+   "04-prendas-delicadas#03.0",
+   "02-precios-y-pagos#01.0",
+   "04-prendas-delicadas#05.0",
+   "01-politicas-de-servicio#01.0",
+   "11-personal-y-turnos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.3333333333333333,
+   4.492086410522461,
+   0.548270583152771,
+   0.983091413974762,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q26",
+  "question": "¿Qué hacen si encuentran billetes en el pantalón?",
+  "top5": [
+   "05-recepcion-y-etiquetado#00.0",
+   "11-personal-y-turnos#02.0",
+   "02-precios-y-pagos#01.0",
+   "12-inventario-e-insumos#00.0",
+   "01-politicas-de-servicio#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.3333333333333333,
+   8.341140747070312,
+   0.8693453073501587,
+   0.9669331312179565,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q27",
+  "question": "¿Dónde se pone el código de barras en cada prenda?",
+  "top5": [
+   "05-recepcion-y-etiquetado#01.0",
+   "10-clientes-empresariales#01.0",
+   "05-recepcion-y-etiquetado#02.0",
+   "07-reclamaciones-y-danos#02.0",
+   "08-maquinaria-y-mantenimiento#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   9.37739372253418,
+   0.7709893584251404,
+   0.9570919871330261,
+   0.75
+  ]
+ },
+ {
+  "id": "q28",
+  "question": "¿Me mandan comprobante de lo que dejé?",
+  "top5": [
+   "07-reclamaciones-y-danos#01.0",
+   "10-clientes-empresariales#00.0",
+   "04-prendas-delicadas#02.0",
+   "01-politicas-de-servicio#02.0",
+   "12-inventario-e-insumos#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   3.8646368980407715,
+   0.6221835613250732,
+   0.919460117816925,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q29",
+  "question": "¿Qué pasa si no estoy de acuerdo con los desperfectos que anotaron en mi ropa?",
+  "top5": [
+   "05-recepcion-y-etiquetado#03.0",
+   "05-recepcion-y-etiquetado#02.0",
+   "12-inventario-e-insumos#05.0",
+   "06-entregas-a-domicilio#02.0",
+   "01-politicas-de-servicio#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   4.2787089347839355,
+   0.6227706670761108,
+   0.9018414616584778,
+   0.16666666666666666
+  ]
+ },
+ {
+  "id": "q30",
+  "question": "¿Qué días se revisan las prendas que van a taller de fuera?",
+  "top5": [
+   "04-prendas-delicadas#02.0",
+   "05-recepcion-y-etiquetado#04.0",
+   "04-prendas-delicadas#05.0",
+   "01-politicas-de-servicio#04.0",
+   "04-prendas-delicadas#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   9.03760814666748,
+   0.6332643032073975,
+   0.9528648853302002,
+   0.8
+  ]
+ },
+ {
+  "id": "q31",
+  "question": "Mi abrigo vintage no trae instrucciones de lavado, ¿lo aceptan?",
+  "top5": [
+   "05-recepcion-y-etiquetado#05.0",
+   "02-precios-y-pagos#00.0",
+   "07-reclamaciones-y-danos#00.0",
+   "04-prendas-delicadas#01.0",
+   "05-recepcion-y-etiquetado#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.3333333333333333,
+   4.031858444213867,
+   0.5056896209716797,
+   0.8197237849235535,
+   0.16666666666666666
+  ]
+ },
+ {
+  "id": "q32",
+  "question": "¿Llegan a recoger ropa a Santa Lucía del Camino?",
+  "top5": [
+   "06-entregas-a-domicilio#00.0",
+   "01-politicas-de-servicio#00.0",
+   "01-politicas-de-servicio#04.0",
+   "09-seguridad-y-quimicos#02.0",
+   "06-entregas-a-domicilio#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   16.61112403869629,
+   0.8488287925720215,
+   0.965821385383606,
+   0.8333333333333334
+  ]
+ },
+ {
+  "id": "q33",
+  "question": "¿A partir de qué monto ya no pago el servicio a domicilio?",
+  "top5": [
+   "02-precios-y-pagos#03.0",
+   "06-entregas-a-domicilio#03.0",
+   "06-entregas-a-domicilio#01.0",
+   "01-politicas-de-servicio#01.0",
+   "06-entregas-a-domicilio#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   6.5505781173706055,
+   0.5326542854309082,
+   0.8624285459518433,
+   0.4
+  ]
+ },
+ {
+  "id": "q34",
+  "question": "¿En qué horarios pueden pasar por mi ropa?",
+  "top5": [
+   "01-politicas-de-servicio#05.0",
+   "11-personal-y-turnos#03.0",
+   "06-entregas-a-domicilio#05.0",
+   "01-politicas-de-servicio#04.0",
+   "05-recepcion-y-etiquetado#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   6.585577964782715,
+   0.625005304813385,
+   0.9677474498748779,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q35",
+  "question": "¿El repartidor trae cambio si le pago con un billete grande?",
+  "top5": [
+   "06-entregas-a-domicilio#03.0",
+   "06-entregas-a-domicilio#04.0",
+   "06-entregas-a-domicilio#02.0",
+   "02-precios-y-pagos#02.0",
+   "11-personal-y-turnos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   10.059285163879395,
+   0.8132419586181641,
+   0.981257438659668,
+   0.5
+  ]
+ },
+ {
+  "id": "q36",
+  "question": "¿Le pueden dejar mi ropa a mi vecina?",
+  "top5": [
+   "02-precios-y-pagos#03.0",
+   "04-prendas-delicadas#01.0",
+   "05-recepcion-y-etiquetado#02.0",
+   "03-manchas-y-tratamientos#06.0",
+   "01-politicas-de-servicio#02.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.3333333333333333,
+   3.4537577629089355,
+   0.49276456236839294,
+   0.8134910464286804,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q37",
+  "question": "¿Qué pasa con las entregas cuando está lloviendo mucho?",
+  "top5": [
+   "06-entregas-a-domicilio#02.0",
+   "06-entregas-a-domicilio#04.0",
+   "06-entregas-a-domicilio#03.0",
+   "06-entregas-a-domicilio#05.0",
+   "01-politicas-de-servicio#00.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.3333333333333333,
+   3.8828184604644775,
+   0.5436525344848633,
+   0.8838912844657898,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q38",
+  "question": "¿Cuánto tiempo tengo para quejarme si me dañaron una prenda?",
+  "top5": [
+   "04-prendas-delicadas#02.0",
+   "07-reclamaciones-y-danos#04.0",
+   "01-politicas-de-servicio#00.0",
+   "07-reclamaciones-y-danos#02.0",
+   "07-reclamaciones-y-danos#01.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.5,
+   3.3599205017089844,
+   0.5671924352645874,
+   0.7533681392669678,
+   0.5
+  ]
+ },
+ {
+  "id": "q39",
+  "question": "¿Cuánto me pagan como máximo si arruinan mi ropa?",
+  "top5": [
+   "07-reclamaciones-y-danos#01.0",
+   "06-entregas-a-domicilio#03.0",
+   "07-reclamaciones-y-danos#04.0",
+   "10-clientes-empresariales#00.0",
+   "11-personal-y-turnos#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   3.7758727073669434,
+   0.46029114723205566,
+   0.7944086194038391,
+   0.25
+  ]
+ },
+ {
+  "id": "q40",
+  "question": "¿Qué hacen si pierden una de mis camisas?",
+  "top5": [
+   "02-precios-y-pagos#00.0",
+   "07-reclamaciones-y-danos#02.0",
+   "02-precios-y-pagos#05.0",
+   "03-manchas-y-tratamientos#05.0",
+   "05-recepcion-y-etiquetado#03.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.0,
+   3.5548441410064697,
+   0.5464712977409363,
+   0.894661545753479,
+   0.5
+  ]
+ },
+ {
+  "id": "q41",
+  "question": "Mi suéter quedó más chico pero seguí la etiqueta, ¿quién responde?",
+  "top5": [
+   "05-recepcion-y-etiquetado#01.0",
+   "05-recepcion-y-etiquetado#05.0",
+   "07-reclamaciones-y-danos#04.0",
+   "05-recepcion-y-etiquetado#04.0",
+   "12-inventario-e-insumos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   4.57560920715332,
+   0.5569493770599365,
+   0.9076658487319946,
+   0.16666666666666666
+  ]
+ },
+ {
+  "id": "q42",
+  "question": "¿Quién decide en una queja de mucho dinero?",
+  "top5": [
+   "07-reclamaciones-y-danos#05.0",
+   "05-recepcion-y-etiquetado#00.0",
+   "07-reclamaciones-y-danos#00.0",
+   "11-personal-y-turnos#05.0",
+   "12-inventario-e-insumos#05.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.3333333333333333,
+   3.4053401947021484,
+   0.49950695037841797,
+   0.8212147951126099,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q43",
+  "question": "¿Cada cuánto se analizan las causas de las quejas?",
+  "top5": [
+   "07-reclamaciones-y-danos#05.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "08-maquinaria-y-mantenimiento#01.0",
+   "07-reclamaciones-y-danos#00.0",
+   "12-inventario-e-insumos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.3333333333333333,
+   8.205558776855469,
+   0.670880913734436,
+   0.9288702011108398,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q44",
+  "question": "¿Cuándo hay que reemplazar el cartucho filtrante de la máquina de seco?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#00.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "11-personal-y-turnos#01.0",
+   "08-maquinaria-y-mantenimiento#05.0",
+   "08-maquinaria-y-mantenimiento#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.2,
+   14.094524383544922,
+   0.8814594745635986,
+   0.9944154024124146,
+   0.8
+  ]
+ },
+ {
+  "id": "q45",
+  "question": "¿Hasta qué porcentaje se llenan las lavadoras grandes?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#01.0",
+   "04-prendas-delicadas#05.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "02-precios-y-pagos#00.0",
+   "08-maquinaria-y-mantenimiento#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.75,
+   5.437001705169678,
+   0.7622376084327698,
+   0.9836472868919373,
+   0.25
+  ]
+ },
+ {
+  "id": "q46",
+  "question": "¿Cuál es la principal causa de incendio en una lavandería?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#02.0",
+   "07-reclamaciones-y-danos#05.0",
+   "04-prendas-delicadas#05.0",
+   "10-clientes-empresariales#03.0",
+   "12-inventario-e-insumos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   14.952173233032227,
+   0.861765444278717,
+   0.9591278433799744,
+   1.0
+  ]
+ },
+ {
+  "id": "q47",
+  "question": "¿A qué presión trabajan las planchas de vapor?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#03.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "01-politicas-de-servicio#03.0",
+   "04-prendas-delicadas#00.0",
+   "04-prendas-delicadas#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   12.40728759765625,
+   0.7943445444107056,
+   0.9863541722297668,
+   0.75
+  ]
+ },
+ {
+  "id": "q48",
+  "question": "¿Qué día se programa el servicio grande del proveedor a las máquinas?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#04.0",
+   "12-inventario-e-insumos#03.0",
+   "01-politicas-de-servicio#00.0",
+   "02-precios-y-pagos#05.0",
+   "08-maquinaria-y-mantenimiento#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.16666666666666666,
+   8.213579177856445,
+   0.6344882845878601,
+   0.9068717360496521,
+   0.5
+  ]
+ },
+ {
+  "id": "q49",
+  "question": "La lavadora se trabó con ropa adentro, ¿la abro a la fuerza?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#05.0",
+   "08-maquinaria-y-mantenimiento#01.0",
+   "02-precios-y-pagos#00.0",
+   "04-prendas-delicadas#05.0",
+   "01-politicas-de-servicio#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.16666666666666666,
+   13.088005065917969,
+   0.7834966778755188,
+   0.9570850133895874,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q50",
+  "question": "¿Por qué no sirven los guantes de látex para el solvente?",
+  "top5": [
+   "09-seguridad-y-quimicos#00.0",
+   "12-inventario-e-insumos#01.0",
+   "09-seguridad-y-quimicos#02.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "03-manchas-y-tratamientos#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   16.32928466796875,
+   0.8650012612342834,
+   0.9761036038398743,
+   1.0
+  ]
+ },
+ {
+  "id": "q51",
+  "question": "¿Qué químicos no pueden estar juntos en el gabinete?",
+  "top5": [
+   "09-seguridad-y-quimicos#01.0",
+   "12-inventario-e-insumos#03.0",
+   "09-seguridad-y-quimicos#00.0",
+   "09-seguridad-y-quimicos#04.0",
+   "09-seguridad-y-quimicos#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   9.910720825195312,
+   0.8283438086509705,
+   0.9920741319656372,
+   1.0
+  ]
+ },
+ {
+  "id": "q52",
+  "question": "Se tiró solvente en el piso, ¿lo puedo echar a la coladera?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#01.0",
+   "12-inventario-e-insumos#01.0",
+   "09-seguridad-y-quimicos#00.0",
+   "09-seguridad-y-quimicos#02.0",
+   "08-maquinaria-y-mantenimiento#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.6,
+   3.9188144207000732,
+   0.5115668773651123,
+   0.8770376443862915,
+   0.2
+  ]
+ },
+ {
+  "id": "q53",
+  "question": "¿Es peligroso combinar cloro con vinagre?",
+  "top5": [
+   "09-seguridad-y-quimicos#03.0",
+   "09-seguridad-y-quimicos#01.0",
+   "09-seguridad-y-quimicos#02.0",
+   "03-manchas-y-tratamientos#06.0",
+   "03-manchas-y-tratamientos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   12.282207489013672,
+   0.801361083984375,
+   0.9686124324798584,
+   0.75
+  ]
+ },
+ {
+  "id": "q54",
+  "question": "Me cayó desmanchador en el ojo, ¿qué hago?",
+  "top5": [
+   "12-inventario-e-insumos#04.0",
+   "03-manchas-y-tratamientos#01.0",
+   "09-seguridad-y-quimicos#00.0",
+   "09-seguridad-y-quimicos#03.0",
+   "10-clientes-empresariales#05.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.6666666666666666,
+   4.130621433258057,
+   0.6501890420913696,
+   0.9596211314201355,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q55",
+  "question": "¿Dónde nos juntamos si hay que evacuar la planta?",
+  "top5": [
+   "09-seguridad-y-quimicos#05.0",
+   "11-personal-y-turnos#00.0",
+   "09-seguridad-y-quimicos#02.0",
+   "07-reclamaciones-y-danos#02.0",
+   "12-inventario-e-insumos#02.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.6666666666666666,
+   2.8248891830444336,
+   0.6150996088981628,
+   0.8789117336273193,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "q56",
+  "question": "¿A qué hora recogen las sábanas y toallas de los hoteles?",
+  "top5": [
+   "10-clientes-empresariales#00.0",
+   "10-clientes-empresariales#05.0",
+   "01-politicas-de-servicio#04.0",
+   "01-politicas-de-servicio#05.0",
+   "11-personal-y-turnos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   17.205474853515625,
+   0.8689994812011719,
+   0.9884015917778015,
+   0.8
+  ]
+ },
+ {
+  "id": "q57",
+  "question": "¿Cómo evitan que se revuelvan las filipinas de distintos restaurantes?",
+  "top5": [
+   "10-clientes-empresariales#01.0",
+   "09-seguridad-y-quimicos#03.0",
+   "10-clientes-empresariales#02.0",
+   "10-clientes-empresariales#05.0",
+   "03-manchas-y-tratamientos#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   8.827654838562012,
+   0.8449960947036743,
+   0.9862396121025085,
+   0.4
+  ]
+ },
+ {
+  "id": "q58",
+  "question": "¿Qué descuento tiene una empresa que manda 900 kilos al mes?",
+  "top5": [
+   "10-clientes-empresariales#02.0",
+   "02-precios-y-pagos#05.0",
+   "10-clientes-empresariales#04.0",
+   "10-clientes-empresariales#03.0",
+   "10-clientes-empresariales#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.16666666666666666,
+   17.072113037109375,
+   0.8903458118438721,
+   0.990253210067749,
+   0.8333333333333334
+  ]
+ },
+ {
+  "id": "q59",
+  "question": "¿Cada cuánto se factura a las empresas con contrato?",
+  "top5": [
+   "10-clientes-empresariales#03.0",
+   "02-precios-y-pagos#04.0",
+   "06-entregas-a-domicilio#01.0",
+   "10-clientes-empresariales#02.0",
+   "10-clientes-empresariales#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   12.999626159667969,
+   0.9259229898452759,
+   0.9964081645011902,
+   1.0
+  ]
+ },
+ {
+  "id": "q60",
+  "question": "¿Qué información viene en el resumen mensual que reciben las empresas?",
+  "top5": [
+   "12-inventario-e-insumos#05.0",
+   "11-personal-y-turnos#05.0",
+   "10-clientes-empresariales#02.0",
+   "10-clientes-empresariales#03.0",
+   "01-politicas-de-servicio#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   5.102725505828857,
+   0.6062144637107849,
+   0.9716137647628784,
+   0.16666666666666666
+  ]
+ },
+ {
+  "id": "q61",
+  "question": "¿Qué pasa con una toalla de hotel que sigue manchada de maquillaje?",
+  "top5": [
+   "10-clientes-empresariales#05.0",
+   "10-clientes-empresariales#00.0",
+   "03-manchas-y-tratamientos#01.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "03-manchas-y-tratamientos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   18.517900466918945,
+   0.8620416522026062,
+   0.9831478595733643,
+   0.8333333333333334
+  ]
+ },
+ {
+  "id": "q62",
+  "question": "¿A qué hora empieza el turno de la tarde en planta?",
+  "top5": [
+   "11-personal-y-turnos#00.0",
+   "11-personal-y-turnos#01.0",
+   "11-personal-y-turnos#03.0",
+   "09-seguridad-y-quimicos#05.0",
+   "08-maquinaria-y-mantenimiento#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   8.709043502807617,
+   0.6929212212562561,
+   0.9865524172782898,
+   0.6
+  ]
+ },
+ {
+  "id": "q63",
+  "question": "¿Cuándo puede un empleado nuevo usar la máquina de lavado en seco?",
+  "top5": [
+   "11-personal-y-turnos#01.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "08-maquinaria-y-mantenimiento#05.0",
+   "02-precios-y-pagos#00.0",
+   "03-manchas-y-tratamientos#06.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   13.166572570800781,
+   0.7366015911102295,
+   0.9727502465248108,
+   0.6666666666666666
+  ]
+ },
+ {
+  "id": "q64",
+  "question": "¿Puedo trabajar en planta con mis anillos puestos?",
+  "top5": [
+   "11-personal-y-turnos#02.0",
+   "11-personal-y-turnos#00.0",
+   "09-seguridad-y-quimicos#00.0",
+   "05-recepcion-y-etiquetado#00.0",
+   "01-politicas-de-servicio#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   6.154797554016113,
+   0.5046966671943665,
+   0.85041743516922,
+   0.5
+  ]
+ },
+ {
+  "id": "q65",
+  "question": "¿Cuántas llegadas tarde cuentan como una inasistencia?",
+  "top5": [
+   "12-inventario-e-insumos#01.0",
+   "01-politicas-de-servicio#00.0",
+   "06-entregas-a-domicilio#02.0",
+   "12-inventario-e-insumos#00.0",
+   "10-clientes-empresariales#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   8.010376930236816,
+   0.6089504361152649,
+   0.7479249835014343,
+   0.5
+  ]
+ },
+ {
+  "id": "q66",
+  "question": "¿Puedo pedir días de descanso en julio?",
+  "top5": [
+   "11-personal-y-turnos#04.0",
+   "12-inventario-e-insumos#01.0",
+   "01-politicas-de-servicio#01.0",
+   "02-precios-y-pagos#02.0",
+   "06-entregas-a-domicilio#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   8.124961853027344,
+   0.5363036394119263,
+   0.8504621386528015,
+   0.5
+  ]
+ },
+ {
+  "id": "q67",
+  "question": "¿Cuánto es el bono extra si no tengo ninguna queja en el mes?",
+  "top5": [
+   "11-personal-y-turnos#05.0",
+   "07-reclamaciones-y-danos#00.0",
+   "01-politicas-de-servicio#00.0",
+   "07-reclamaciones-y-danos#05.0",
+   "07-reclamaciones-y-danos#01.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   13.368221282958984,
+   0.8243913650512695,
+   0.9852102398872375,
+   0.6
+  ]
+ },
+ {
+  "id": "q68",
+  "question": "¿Qué día se cuentan los productos de la bodega?",
+  "top5": [
+   "01-politicas-de-servicio#00.0",
+   "09-seguridad-y-quimicos#01.0",
+   "03-manchas-y-tratamientos#00.0",
+   "12-inventario-e-insumos#04.0",
+   "12-inventario-e-insumos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   8.414754867553711,
+   0.5879724025726318,
+   0.8994483351707458,
+   0.5
+  ]
+ },
+ {
+  "id": "q69",
+  "question": "¿Con cuántos litros de solvente hay que volver a pedir?",
+  "top5": [
+   "12-inventario-e-insumos#01.0",
+   "09-seguridad-y-quimicos#00.0",
+   "09-seguridad-y-quimicos#02.0",
+   "08-maquinaria-y-mantenimiento#00.0",
+   "11-personal-y-turnos#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   10.29011344909668,
+   0.8415401577949524,
+   0.964530348777771,
+   0.75
+  ]
+ },
+ {
+  "id": "q70",
+  "question": "¿Qué me dan si devuelvo los ganchos de alambre?",
+  "top5": [
+   "12-inventario-e-insumos#02.0",
+   "10-clientes-empresariales#05.0",
+   "12-inventario-e-insumos#00.0",
+   "04-prendas-delicadas#01.0",
+   "01-politicas-de-servicio#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   8.743818283081055,
+   0.8369470834732056,
+   0.9894724488258362,
+   0.5
+  ]
+ },
+ {
+  "id": "q71",
+  "question": "¿Cómo se aprueba un nuevo distribuidor de químicos?",
+  "top5": [
+   "11-personal-y-turnos#01.0",
+   "12-inventario-e-insumos#03.0",
+   "09-seguridad-y-quimicos#01.0",
+   "03-manchas-y-tratamientos#00.0",
+   "09-seguridad-y-quimicos#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   5.434890270233154,
+   0.6664994359016418,
+   0.9369292855262756,
+   0.25
+  ]
+ },
+ {
+  "id": "q72",
+  "question": "¿Cuánto duran los quitamanchas con enzimas una vez abiertos?",
+  "top5": [
+   "12-inventario-e-insumos#04.0",
+   "03-manchas-y-tratamientos#02.0",
+   "09-seguridad-y-quimicos#03.0",
+   "03-manchas-y-tratamientos#01.0",
+   "01-politicas-de-servicio#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.2,
+   4.413827419281006,
+   0.6723842024803162,
+   0.9107449650764465,
+   0.2
+  ]
+ },
+ {
+  "id": "q73",
+  "question": "¿Cuánto puede gastar cada sucursal en insumos al mes?",
+  "top5": [
+   "12-inventario-e-insumos#05.0",
+   "12-inventario-e-insumos#02.0",
+   "12-inventario-e-insumos#03.0",
+   "12-inventario-e-insumos#00.0",
+   "01-politicas-de-servicio#05.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   12.23837661743164,
+   0.6274405717849731,
+   0.9293985366821289,
+   1.0
+  ]
+ },
+ {
+  "id": "u01",
+  "question": "¿Lavan tenis o zapatos deportivos?",
+  "top5": [
+   "11-personal-y-turnos#02.0",
+   "10-clientes-empresariales#01.0",
+   "04-prendas-delicadas#05.0",
+   "04-prendas-delicadas#04.0",
+   "10-clientes-empresariales#04.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.5,
+   4.694540500640869,
+   0.5067888498306274,
+   0.7941939234733582,
+   0.25
+  ]
+ },
+ {
+  "id": "u02",
+  "question": "¿Hacen arreglos de costura como subir la bastilla de un pantalón?",
+  "top5": [
+   "05-recepcion-y-etiquetado#00.0",
+   "03-manchas-y-tratamientos#00.0",
+   "05-recepcion-y-etiquetado#01.0",
+   "02-precios-y-pagos#01.0",
+   "11-personal-y-turnos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.6,
+   4.366607666015625,
+   0.6522401571273804,
+   0.9074214696884155,
+   0.2
+  ]
+ },
+ {
+  "id": "u03",
+  "question": "¿Tienen sucursal en Puerto Escondido?",
+  "top5": [
+   "07-reclamaciones-y-danos#04.0",
+   "01-politicas-de-servicio#05.0",
+   "01-politicas-de-servicio#01.0",
+   "12-inventario-e-insumos#05.0",
+   "12-inventario-e-insumos#03.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.3333333333333333,
+   3.6076393127441406,
+   0.5124996900558472,
+   0.8080429434776306,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "u04",
+  "question": "¿Cuánto cuesta lavar una alfombra de la sala?",
+  "top5": [
+   "02-precios-y-pagos#01.0",
+   "06-entregas-a-domicilio#01.0",
+   "02-precios-y-pagos#00.0",
+   "06-entregas-a-domicilio#00.0",
+   "04-prendas-delicadas#04.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.75,
+   2.854522943496704,
+   0.5797587633132935,
+   0.8238095641136169,
+   0.25
+  ]
+ },
+ {
+  "id": "u05",
+  "question": "¿Venden detergente al público?",
+  "top5": [
+   "12-inventario-e-insumos#01.0",
+   "12-inventario-e-insumos#00.0",
+   "09-seguridad-y-quimicos#05.0",
+   "06-entregas-a-domicilio#05.0",
+   "09-seguridad-y-quimicos#01.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.6666666666666666,
+   4.94685173034668,
+   0.866134762763977,
+   0.9768959879875183,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "u06",
+  "question": "¿Pueden teñir una prenda para cambiarle el color?",
+  "top5": [
+   "04-prendas-delicadas#02.0",
+   "03-manchas-y-tratamientos#00.0",
+   "05-recepcion-y-etiquetado#02.0",
+   "04-prendas-delicadas#00.0",
+   "05-recepcion-y-etiquetado#05.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.5,
+   3.8673110008239746,
+   0.5321879982948303,
+   0.8912258148193359,
+   0.5
+  ]
+ },
+ {
+  "id": "u07",
+  "question": "¿Cuál es el sueldo base de un operador de planta?",
+  "top5": [
+   "11-personal-y-turnos#01.0",
+   "11-personal-y-turnos#00.0",
+   "11-personal-y-turnos#05.0",
+   "03-manchas-y-tratamientos#03.0",
+   "11-personal-y-turnos#02.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.25,
+   6.150134086608887,
+   0.6514805555343628,
+   0.9191408753395081,
+   0.5
+  ]
+ },
+ {
+  "id": "u08",
+  "question": "¿Lavan peluches de niños?",
+  "top5": [
+   "10-clientes-empresariales#01.0",
+   "04-prendas-delicadas#05.0",
+   "08-maquinaria-y-mantenimiento#02.0",
+   "04-prendas-delicadas#04.0",
+   "08-maquinaria-y-mantenimiento#01.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.6666666666666666,
+   4.694540500640869,
+   0.5194701552391052,
+   0.8599209785461426,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "u09",
+  "question": "¿Tienen una app para rastrear mi pedido en tiempo real?",
+  "top5": [
+   "12-inventario-e-insumos#01.0",
+   "01-politicas-de-servicio#01.0",
+   "10-clientes-empresariales#00.0",
+   "06-entregas-a-domicilio#05.0",
+   "01-politicas-de-servicio#00.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.4,
+   4.455532550811768,
+   0.5795088410377502,
+   0.8812576532363892,
+   0.2
+  ]
+ },
+ {
+  "id": "u10",
+  "question": "¿De qué marca son las lavadoras que usan?",
+  "top5": [
+   "08-maquinaria-y-mantenimiento#01.0",
+   "08-maquinaria-y-mantenimiento#05.0",
+   "04-prendas-delicadas#05.0",
+   "10-clientes-empresariales#05.0",
+   "05-recepcion-y-etiquetado#03.0"
+  ],
+  "answer": true,
+  "gate_features": [
+   0.0,
+   6.017341613769531,
+   0.6953786611557007,
+   0.9777625203132629,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "u11",
+  "question": "¿Cuántos empleados trabajan en la empresa?",
+  "top5": [
+   "10-clientes-empresariales#03.0",
+   "10-clientes-empresariales#02.0",
+   "03-manchas-y-tratamientos#06.0",
+   "11-personal-y-turnos#01.0",
+   "10-clientes-empresariales#04.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.3333333333333333,
+   4.088561534881592,
+   0.6511380076408386,
+   0.9203378558158875,
+   0.3333333333333333
+  ]
+ },
+ {
+  "id": "u12",
+  "question": "¿Lavan cortinas y persianas?",
+  "top5": [
+   "10-clientes-empresariales#01.0",
+   "04-prendas-delicadas#05.0",
+   "04-prendas-delicadas#04.0",
+   "11-personal-y-turnos#00.0",
+   "08-maquinaria-y-mantenimiento#01.0"
+  ],
+  "answer": false,
+  "gate_features": [
+   0.6666666666666666,
+   4.694540500640869,
+   0.5825721025466919,
+   0.8927589654922485,
+   0.3333333333333333
+  ]
+ }
+]

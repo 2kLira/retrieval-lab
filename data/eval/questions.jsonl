@@ -1,0 +1,85 @@
+{"id": "q01", "question": "¿En cuánto tiempo me regresan un traje si lo dejo en tintorería normal?", "evidence": "se entrega en 72 horas hábiles"}
+{"id": "q02", "question": "Necesito mi saco para mañana, ¿cuánto más me cobran por urgencia?", "evidence": "recargo del 40 por ciento"}
+{"id": "q03", "question": "¿Me reciben una chamarra que se calienta con batería?", "evidence": "artículos con pilas integradas"}
+{"id": "q04", "question": "No me gustó cómo quedó planchada mi camisa, ¿qué puedo hacer?", "evidence": "dentro de los siguientes 7 días naturales"}
+{"id": "q05", "question": "¿Qué pasa con la ropa que nadie pasa a recoger?", "evidence": "se consideran abandonadas"}
+{"id": "q06", "question": "¿Puedo dejar ropa nueva un domingo?", "evidence": "solo para entregas, sin recepción de prendas nuevas"}
+{"id": "q07", "question": "¿Cuál es el mínimo de peso para lavar por kilo y cuánto cuesta?", "evidence": "mínimo de 3 kilos por orden"}
+{"id": "q08", "question": "¿Cuánto sale limpiar un edredón king?", "evidence": "king size 340 pesos"}
+{"id": "q09", "question": "¿Puedo pagar con cheque?", "evidence": "No aceptamos cheques personales"}
+{"id": "q10", "question": "¿Tengo que pagar algo por adelantado si mi pedido es caro?", "evidence": "anticipo del 50 por ciento"}
+{"id": "q11", "question": "Se me olvidó pedir mi CFDI el mes pasado, ¿todavía me lo pueden hacer?", "evidence": "no se pueden emitir facturas de ese periodo"}
+{"id": "q12", "question": "¿Qué gano si soy cliente frecuente?", "evidence": "Cada 10 órdenes pagadas"}
+{"id": "q13", "question": "¿Por qué no hay que meter a la secadora una prenda con una mancha que no sabemos qué es?", "evidence": "fijan las proteínas y los taninos"}
+{"id": "q14", "question": "Se me cayó merlot en una blusa de lana, ¿cómo lo quitan?", "evidence": "se manda directo a desmanchado profesional en planta"}
+{"id": "q15", "question": "¿Se puede usar peróxido de hidrógeno en una mancha de sangre?", "evidence": "agua oxigenada al 3 por ciento"}
+{"id": "q16", "question": "¿Cómo se quita el aceite que salpicó al freír?", "evidence": "se cubren con talco o fécula"}
+{"id": "q17", "question": "¿La mancha de un bolígrafo de gel sale con alcohol?", "evidence": "La tinta de gel no responde al alcohol"}
+{"id": "q18", "question": "Mis camisas blancas tienen manchas amarillas en las axilas, ¿cómo se tratan?", "evidence": "solución de bicarbonato y agua tibia"}
+{"id": "q19", "question": "¿Por qué no se debe usar blanqueador en manchas de fierro oxidado?", "evidence": "deja la mancha más oscura"}
+{"id": "q20", "question": "¿A qué temperatura máxima se seca una blusa de seda?", "evidence": "temperatura de secado máxima de 40 grados"}
+{"id": "q21", "question": "¿Por qué no se cuelga un suéter de cashmere?", "evidence": "el gancho deforma los hombros"}
+{"id": "q22", "question": "¿Cuánto tarda la limpieza de una chamarra de cuero?", "evidence": "el tiempo de entrega es de 15 días hábiles"}
+{"id": "q23", "question": "Me caso el próximo año, ¿cuánto tarda el servicio para mi vestido después de la boda?", "evidence": "El proceso completo tarda tres semanas"}
+{"id": "q24", "question": "¿Cómo lavan un huipil bordado?", "evidence": "se lavan a mano con jabón neutro y agua fría"}
+{"id": "q25", "question": "Mi vestido tiene unas piedritas sueltas, ¿qué hacen con eso?", "evidence": "si quiere que se refuerce antes del lavado"}
+{"id": "q26", "question": "¿Qué hacen si encuentran billetes en el pantalón?", "evidence": "se cuenta en voz alta y se anota en la nota"}
+{"id": "q27", "question": "¿Dónde se pone el código de barras en cada prenda?", "evidence": "costura interna del cuello o la cintura"}
+{"id": "q28", "question": "¿Me mandan comprobante de lo que dejé?", "evidence": "recibe una copia por WhatsApp"}
+{"id": "q29", "question": "¿Qué pasa si no estoy de acuerdo con los desperfectos que anotaron en mi ropa?", "evidence": "la prenda no se recibe"}
+{"id": "q30", "question": "¿Qué días se revisan las prendas que van a taller de fuera?", "evidence": "martes y viernes"}
+{"id": "q31", "question": "Mi abrigo vintage no trae instrucciones de lavado, ¿lo aceptan?", "evidence": "carta de deslinde"}
+{"id": "q32", "question": "¿Llegan a recoger ropa a Santa Lucía del Camino?", "evidence": "incluyendo Santa Lucía del Camino"}
+{"id": "q33", "question": "¿A partir de qué monto ya no pago el servicio a domicilio?", "evidence": "gratis en órdenes mayores a 600 pesos"}
+{"id": "q34", "question": "¿En qué horarios pueden pasar por mi ropa?", "evidence": "9:00 a 12:00, 12:00 a 15:00 y 16:00 a 19:00"}
+{"id": "q35", "question": "¿El repartidor trae cambio si le pago con un billete grande?", "evidence": "cambio máximo de 500 pesos"}
+{"id": "q36", "question": "¿Le pueden dejar mi ropa a mi vecina?", "evidence": "persona registrada previamente en su perfil"}
+{"id": "q37", "question": "¿Qué pasa con las entregas cuando está lloviendo mucho?", "evidence": "se pasan a la camioneta"}
+{"id": "q38", "question": "¿Cuánto tiempo tengo para quejarme si me dañaron una prenda?", "evidence": "dentro de las 48 horas siguientes a la entrega"}
+{"id": "q39", "question": "¿Cuánto me pagan como máximo si arruinan mi ropa?", "evidence": "diez veces el costo del servicio"}
+{"id": "q40", "question": "¿Qué hacen si pierden una de mis camisas?", "evidence": "se busca durante 15 días en todas las sucursales"}
+{"id": "q41", "question": "Mi suéter quedó más chico pero seguí la etiqueta, ¿quién responde?", "evidence": "la responsabilidad es del fabricante"}
+{"id": "q42", "question": "¿Quién decide en una queja de mucho dinero?", "evidence": "las resuelve la gerencia general"}
+{"id": "q43", "question": "¿Cada cuánto se analizan las causas de las quejas?", "evidence": "Una vez al mes se revisan las causas raíz"}
+{"id": "q44", "question": "¿Cuándo hay que reemplazar el cartucho filtrante de la máquina de seco?", "evidence": "cada 400 ciclos"}
+{"id": "q45", "question": "¿Hasta qué porcentaje se llenan las lavadoras grandes?", "evidence": "al 80 por ciento de su capacidad"}
+{"id": "q46", "question": "¿Cuál es la principal causa de incendio en una lavandería?", "evidence": "la pelusa acumulada"}
+{"id": "q47", "question": "¿A qué presión trabajan las planchas de vapor?", "evidence": "La presión de trabajo para las planchas es de 5 bar"}
+{"id": "q48", "question": "¿Qué día se programa el servicio grande del proveedor a las máquinas?", "evidence": "se agenda en domingo"}
+{"id": "q49", "question": "La lavadora se trabó con ropa adentro, ¿la abro a la fuerza?", "evidence": "no se fuerza la puerta"}
+{"id": "q50", "question": "¿Por qué no sirven los guantes de látex para el solvente?", "evidence": "el solvente los degrada en pocos minutos"}
+{"id": "q51", "question": "¿Qué químicos no pueden estar juntos en el gabinete?", "evidence": "Nunca se guardan ácidos junto a productos con cloro"}
+{"id": "q52", "question": "Se tiró solvente en el piso, ¿lo puedo echar a la coladera?", "evidence": "El residuo nunca se tira al drenaje"}
+{"id": "q53", "question": "¿Es peligroso combinar cloro con vinagre?", "evidence": "se liberan gases tóxicos"}
+{"id": "q54", "question": "Me cayó desmanchador en el ojo, ¿qué hago?", "evidence": "durante 15 minutos sin parar"}
+{"id": "q55", "question": "¿Dónde nos juntamos si hay que evacuar la planta?", "evidence": "el estacionamiento trasero"}
+{"id": "q56", "question": "¿A qué hora recogen las sábanas y toallas de los hoteles?", "evidence": "recolección diaria a las 7:00"}
+{"id": "q57", "question": "¿Cómo evitan que se revuelvan las filipinas de distintos restaurantes?", "evidence": "código de color en las bolsas"}
+{"id": "q58", "question": "¿Qué descuento tiene una empresa que manda 900 kilos al mes?", "evidence": "el descuento sube a 22 por ciento"}
+{"id": "q59", "question": "¿Cada cuánto se factura a las empresas con contrato?", "evidence": "La facturación es quincenal"}
+{"id": "q60", "question": "¿Qué información viene en el resumen mensual que reciben las empresas?", "evidence": "kilos procesados, piezas dañadas, piezas extraviadas"}
+{"id": "q61", "question": "¿Qué pasa con una toalla de hotel que sigue manchada de maquillaje?", "evidence": "se le devuelve al hotel con etiqueta roja"}
+{"id": "q62", "question": "¿A qué hora empieza el turno de la tarde en planta?", "evidence": "vespertino de 14:00 a 22:00"}
+{"id": "q63", "question": "¿Cuándo puede un empleado nuevo usar la máquina de lavado en seco?", "evidence": "hasta aprobar el examen de seguridad"}
+{"id": "q64", "question": "¿Puedo trabajar en planta con mis anillos puestos?", "evidence": "no se permiten anillos, pulseras ni cabello suelto"}
+{"id": "q65", "question": "¿Cuántas llegadas tarde cuentan como una inasistencia?", "evidence": "Tres retardos de más de 10 minutos"}
+{"id": "q66", "question": "¿Puedo pedir días de descanso en julio?", "evidence": "temporada de Guelaguetza"}
+{"id": "q67", "question": "¿Cuánto es el bono extra si no tengo ninguna queja en el mes?", "evidence": "bono adicional de 600 pesos"}
+{"id": "q68", "question": "¿Qué día se cuentan los productos de la bodega?", "evidence": "cada sábado al cierre"}
+{"id": "q69", "question": "¿Con cuántos litros de solvente hay que volver a pedir?", "evidence": "menos de 40 litros de solvente"}
+{"id": "q70", "question": "¿Qué me dan si devuelvo los ganchos de alambre?", "evidence": "regresa 20 ganchos recibe un planchado de camisa gratis"}
+{"id": "q71", "question": "¿Cómo se aprueba un nuevo distribuidor de químicos?", "evidence": "prueba de dos semanas en una sola sucursal"}
+{"id": "q72", "question": "¿Cuánto duran los quitamanchas con enzimas una vez abiertos?", "evidence": "caducan seis meses después de abiertos"}
+{"id": "q73", "question": "¿Cuánto puede gastar cada sucursal en insumos al mes?", "evidence": "18,000 pesos al mes"}
+{"id": "u01", "question": "¿Lavan tenis o zapatos deportivos?", "evidence": null}
+{"id": "u02", "question": "¿Hacen arreglos de costura como subir la bastilla de un pantalón?", "evidence": null}
+{"id": "u03", "question": "¿Tienen sucursal en Puerto Escondido?", "evidence": null}
+{"id": "u04", "question": "¿Cuánto cuesta lavar una alfombra de la sala?", "evidence": null}
+{"id": "u05", "question": "¿Venden detergente al público?", "evidence": null}
+{"id": "u06", "question": "¿Pueden teñir una prenda para cambiarle el color?", "evidence": null}
+{"id": "u07", "question": "¿Cuál es el sueldo base de un operador de planta?", "evidence": null}
+{"id": "u08", "question": "¿Lavan peluches de niños?", "evidence": null}
+{"id": "u09", "question": "¿Tienen una app para rastrear mi pedido en tiempo real?", "evidence": null}
+{"id": "u10", "question": "¿De qué marca son las lavadoras que usan?", "evidence": null}
+{"id": "u11", "question": "¿Cuántos empleados trabajan en la empresa?", "evidence": null}
+{"id": "u12", "question": "¿Lavan cortinas y persianas?", "evidence": null}

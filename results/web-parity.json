@@ -1,0 +1,8 @@
+{
+ "questions": 85,
+ "same_top1": 1,
+ "same_answer_decision": 1,
+ "same_top5_set": 1,
+ "same_top5_order": 1,
+ "top1_tie_tolerance": 0.01
+}

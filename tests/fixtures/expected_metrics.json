@@ -1,0 +1,54 @@
+{
+  "note": "Frozen deliberately. A change here needs a reason in CHANGELOG.md. See tests/test_regression.py.",
+  "runs": {
+    "BM25": {
+      "hit@1": 0.562,
+      "recall@5": 0.74,
+      "mrr@10": 0.641,
+      "ndcg@10": 0.678
+    },
+    "BM25 + contextual headers": {
+      "hit@1": 0.534,
+      "recall@5": 0.781,
+      "mrr@10": 0.645,
+      "ndcg@10": 0.691
+    },
+    "BM25 + PRF expansion": {
+      "hit@1": 0.507,
+      "recall@5": 0.795,
+      "mrr@10": 0.626,
+      "ndcg@10": 0.681
+    },
+    "Dense (lsa-char-128d)": {
+      "hit@1": 0.616,
+      "recall@5": 0.849,
+      "mrr@10": 0.716,
+      "ndcg@10": 0.765
+    },
+    "Dense + doc expansion": {
+      "hit@1": 0.712,
+      "recall@5": 0.849,
+      "mrr@10": 0.771,
+      "ndcg@10": 0.803
+    },
+    "Hybrid (RRF)": {
+      "hit@1": 0.575,
+      "recall@5": 0.863,
+      "mrr@10": 0.684,
+      "ndcg@10": 0.737
+    },
+    "Hybrid + LTR reranker (CV on test)": {
+      "hit@1": 0.658,
+      "recall@5": 0.863,
+      "mrr@10": 0.732,
+      "ndcg@10": 0.771
+    },
+    "Final system (trained on dev)": {
+      "hit@1": 0.685,
+      "recall@5": 0.849,
+      "mrr@10": 0.746,
+      "ndcg@10": 0.781
+    }
+  },
+  "candidate_recall": 0.973
+}

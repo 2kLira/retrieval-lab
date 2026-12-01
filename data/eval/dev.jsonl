@@ -1,0 +1,138 @@
+{"id": "d01", "question": "¿El domingo cuenta para el plazo de entrega?", "evidence": "Los domingos no cuentan como día hábil"}
+{"id": "d02", "question": "¿Puedo pedir servicio urgente para mi vestido de boda?", "evidence": "No aplica para vestidos de novia"}
+{"id": "d03", "question": "Tengo ropa húmeda que dejé en una bolsa desde el lunes, ¿la reciben?", "evidence": "prendas mojadas que lleven más de dos días guardadas en bolsa"}
+{"id": "d04", "question": "Si ya me habían dicho que la mancha no salía, ¿aplica la garantía?", "evidence": "La garantía no cubre manchas que se advirtieron como permanentes"}
+{"id": "d05", "question": "¿Me avisan antes de donar la ropa que no recogí?", "evidence": "se envían tres recordatorios por WhatsApp"}
+{"id": "d06", "question": "¿Hasta qué hora atienden en fin de semana?", "evidence": "los sábados de 9:00 a 15:00"}
+{"id": "d07", "question": "Si mi ropa va por peso, ¿las camisas me las entregan lisas sin pagar extra?", "evidence": "se cobra aparte a 18 pesos por pieza"}
+{"id": "d08", "question": "¿Cuánto cobran por un blazer sin pantalón?", "evidence": "un saco solo 135 pesos"}
+{"id": "d09", "question": "¿Puedo pagar a meses?", "evidence": "meses sin intereses solo aplican en compras mayores a 1,500 pesos"}
+{"id": "d10", "question": "¿Para mi traje de boda me piden el total desde el inicio?", "evidence": "siempre requieren el pago completo por adelantado"}
+{"id": "d11", "question": "¿Qué documento necesitan para hacerme factura?", "evidence": "constancia de situación fiscal"}
+{"id": "d12", "question": "¿Se me pierden los beneficios acumulados si dejo de ir un año?", "evidence": "Los puntos vencen a los 12 meses de inactividad"}
+{"id": "d13", "question": "¿Cómo saben si un producto va a desteñir la tela?", "evidence": "se espera cinco minutos para revisar si el color se corre"}
+{"id": "d14", "question": "Derramé tinto hace semanas en una camiseta blanca, ¿qué le aplican?", "evidence": "percarbonato de sodio solo en algodón blanco"}
+{"id": "d15", "question": "¿Sirve el agua caliente para la ropa con sangre?", "evidence": "se trata exclusivamente con agua fría y enzimas"}
+{"id": "d16", "question": "Me salpicó la sartén, ¿froto fuerte la tela?", "evidence": "golpeando con un paño sin tallar"}
+{"id": "d17", "question": "¿Cómo quitan la tinta de un bolígrafo normal?", "evidence": "alcohol isopropílico aplicado con un hisopo"}
+{"id": "d18", "question": "¿Le echan carbonato a una blusa fina con aureolas?", "evidence": "En camisas de seda no se usa bicarbonato"}
+{"id": "d19", "question": "¿Cualquier empleado puede tratar el fierro oxidado en una prenda?", "evidence": "solo lo aplica personal de planta"}
+{"id": "d20", "question": "¿Cómo planchan la seda sin dañarla?", "evidence": "Se plancha por el revés con un paño de algodón"}
+{"id": "d21", "question": "¿Qué hacen para que mi abrigo no quede lustroso?", "evidence": "se vaporizan en lugar de planchar directo para no dejar brillos"}
+{"id": "d22", "question": "¿Mi chamarra de gamuza puede cambiar de color al limpiarla?", "evidence": "ligera variación de tono"}
+{"id": "d23", "question": "¿Cómo entregan el vestido de novia para guardarlo muchos años?", "evidence": "empaque libre de ácido"}
+{"id": "d24", "question": "¿Mi rebozo artesanal puede ir al proceso químico?", "evidence": "el solvente puede deslavar los tintes naturales"}
+{"id": "d25", "question": "¿Cómo protegen un vestido con lentejuelas en la lavadora?", "evidence": "bolsa de malla individual"}
+{"id": "d26", "question": "¿Qué hacen con las llaves que encuentran en un pantalón?", "evidence": "se guardan en una bolsa sellada con el número de orden"}
+{"id": "d27", "question": "¿Le engrapan la etiqueta a mi ropa?", "evidence": "Nunca se engrapa ni se cose una etiqueta en la prenda"}
+{"id": "d28", "question": "¿Dónde firmo cuando dejo mi ropa?", "evidence": "El cliente firma la nota en la tableta"}
+{"id": "d29", "question": "Mi camisa ya venía sin un botón, ¿lo registran?", "evidence": "se fotografía y se marca en la nota antes de aceptar la prenda"}
+{"id": "d30", "question": "¿En cuántos grupos separan la ropa después de etiquetarla?", "evidence": "se separan en cuatro carros"}
+{"id": "d31", "question": "¿Qué proceso usan si la prenda no dice cómo lavarla?", "evidence": "se trata con el proceso más suave disponible"}
+{"id": "d32", "question": "Vivo en Etla, ¿cuánto cuesta que vayan por mi ropa?", "evidence": "Fuera de esa zona se cotiza por kilómetro"}
+{"id": "d33", "question": "¿Cuánto cobran por llevarme la ropa a la casa?", "evidence": "El envío cuesta 45 pesos por trayecto"}
+{"id": "d34", "question": "¿Me avisan antes de que llegue el repartidor?", "evidence": "avisa por WhatsApp 20 minutos antes de llegar"}
+{"id": "d35", "question": "¿Puedo pagar con transferencia cuando me entregan?", "evidence": "Las transferencias se deben confirmar antes de que el repartidor salga"}
+{"id": "d36", "question": "¿Qué evidencia guarda el repartidor al entregar?", "evidence": "toma foto de la identificación"}
+{"id": "d37", "question": "Si mi entrega se atrasa por la lluvia, ¿me avisan?", "evidence": "recibe un aviso automático del retraso"}
+{"id": "d38", "question": "¿Qué tengo que llevar para hacer una queja?", "evidence": "debe traer la prenda y la nota original"}
+{"id": "d39", "question": "Si tengo el ticket de compra de mi saco, ¿cuánto me reponen?", "evidence": "70 por ciento del valor del ticket"}
+{"id": "d40", "question": "Además del reembolso, ¿me dan algo si pierden mi prenda?", "evidence": "un mes de servicio exprés"}
+{"id": "d41", "question": "¿Me dan algún documento para reclamarle a la tienda donde compré la prenda?", "evidence": "dictamen técnico por escrito"}
+{"id": "d42", "question": "¿En cuánto tiempo me responde la gerencia?", "evidence": "en un máximo de 5 días hábiles"}
+{"id": "d43", "question": "¿Dónde anotan cada queja de clientes?", "evidence": "bitácora de incidentes"}
+{"id": "d44", "question": "¿Con qué frecuencia se le da limpieza al equipo que recupera el solvente?", "evidence": "El destilador se limpia al terminar cada turno"}
+{"id": "d45", "question": "¿Qué día se checan los hules de las lavadoras?", "evidence": "Las juntas de la puerta se revisan cada lunes"}
+{"id": "d46", "question": "¿Cada cuánto dan servicio a la tubería por donde sale el aire caliente?", "evidence": "El ducto de salida se limpia por un técnico cada tres meses"}
+{"id": "d47", "question": "¿Qué rutina tiene el generador de vapor cada mañana?", "evidence": "se purga al inicio de cada día"}
+{"id": "d48", "question": "¿Dónde queda el historial de reparaciones de los equipos?", "evidence": "bitácora de mantenimiento pegada a un costado"}
+{"id": "d49", "question": "Una lavadora marcó error, ¿cómo lo comunico?", "evidence": "video del código de error"}
+{"id": "d50", "question": "¿Qué me pongo para trabajar con los químicos de limpieza en seco?", "evidence": "lentes de seguridad y mandil impermeable"}
+{"id": "d51", "question": "¿En qué mueble van los productos peligrosos?", "evidence": "gabinete metálico ventilado"}
+{"id": "d52", "question": "¿Quién recoge los desechos tóxicos de la planta?", "evidence": "gestor de residuos peligrosos autorizado"}
+{"id": "d53", "question": "¿Puedo combinar dos quitamanchas en el mismo atomizador?", "evidence": "dos desmanchadores de marcas distintas"}
+{"id": "d54", "question": "¿Cada cuándo se revisa el botiquín?", "evidence": "El botiquín y la regadera lavaojos se revisan cada mes"}
+{"id": "d55", "question": "¿Cada cuánto practican qué hacer en una emergencia?", "evidence": "simulacro de evacuación cada seis meses"}
+{"id": "d56", "question": "¿Qué precio tienen las sábanas para los hoteleros?", "evidence": "tarifa preferencial de 24 pesos"}
+{"id": "d57", "question": "¿A qué temperatura lavan las filipinas de cocina?", "evidence": "se lavan a 60 grados"}
+{"id": "d58", "question": "Si mi restaurante manda mucha ropa, ¿a partir de qué volumen me rebajan?", "evidence": "más de 300 kilos al mes obtienen 15 por ciento"}
+{"id": "d59", "question": "¿Cuánto dura el contrato con una empresa?", "evidence": "se firman a 12 meses con renovación automática"}
+{"id": "d60", "question": "¿El reporte para empresas lo hacen a mano?", "evidence": "se genera automáticamente desde el sistema"}
+{"id": "d61", "question": "¿Qué hacen con las piezas de baño que traen rastro de cosméticos?", "evidence": "maquillaje o autobronceador se separan"}
+{"id": "d62", "question": "¿Cuánto tiempo se empalman los turnos?", "evidence": "15 minutos de traslape"}
+{"id": "d63", "question": "¿Cuánto dura el entrenamiento de un operador nuevo?", "evidence": "pasa dos semanas de capacitación"}
+{"id": "d64", "question": "¿Qué calzado debe usar el personal?", "evidence": "zapato cerrado antiderrapante"}
+{"id": "d65", "question": "Quiero intercambiar mi horario con otro operador, ¿con cuánto tiempo aviso?", "evidence": "con al menos 24 horas de anticipación"}
+{"id": "d66", "question": "Si quiero irme de viaje en marzo, ¿cuándo debo pedir el permiso?", "evidence": "se solicitan con un mes de anticipación"}
+{"id": "d67", "question": "¿De qué depende el dinero extra que me pagan cada mes?", "evidence": "prendas procesadas sin reclamación"}
+{"id": "d68", "question": "¿En qué archivo registran lo que queda de jabón y bolsas?", "evidence": "se captura en la hoja compartida"}
+{"id": "d69", "question": "¿Cuándo hay que pedir más detergente?", "evidence": "Para detergente el punto de reorden es de 60 kilos"}
+{"id": "d70", "question": "¿Cuál es el mínimo de fundas que hay que tener en cada local?", "evidence": "al menos 500 en existencia"}
+{"id": "d71", "question": "¿Qué piden a un proveedor para comprarle químicos?", "evidence": "entregan hoja de datos de seguridad y factura"}
+{"id": "d72", "question": "¿Cómo saben qué desmanchador se abrió primero?", "evidence": "Se rotulan con la fecha de apertura"}
+{"id": "d73", "question": "¿Qué ocurre si un encargado se pasa del dinero asignado para materiales?", "evidence": "justificar el gasto en la junta mensual"}
+{"id": "e01", "question": "Si llevo mi bolsa de ropa sucia a mediodía, ¿me la regresan mañana?", "evidence": "antes de las 13:00"}
+{"id": "e02", "question": "¿En cualquier local me hacen el servicio rápido?", "evidence": "sucursales con planta propia"}
+{"id": "e03", "question": "Mi overol tiene manchas de spray de grafiti, ¿lo reciben?", "evidence": "restos de pintura en aerosol"}
+{"id": "e04", "question": "Si regreso la camisa mal planchada, ¿me cobran otra vez?", "evidence": "se vuelve a procesar sin costo"}
+{"id": "e05", "question": "¿A dónde va a parar la ropa que la gente nunca reclama?", "evidence": "se dona a una asociación civil"}
+{"id": "e06", "question": "¿A qué hora puedo pasar entre semana después del trabajo?", "evidence": "de lunes a viernes de 8:00 a 20:00"}
+{"id": "e07", "question": "¿El servicio por peso ya me la entrega lista para guardar en el clóset?", "evidence": "Incluye lavado, secado y doblado"}
+{"id": "e08", "question": "¿Qué precio tiene limpiar un vestido de gala?", "evidence": "Los vestidos largos van de 260 a 480 pesos"}
+{"id": "e09", "question": "¿Puedo pagar desde la app de mi banco?", "evidence": "transferencia SPEI"}
+{"id": "e10", "question": "¿A dónde mando mis datos fiscales?", "evidence": "correo de facturación"}
+{"id": "e11", "question": "Si mi empresa ya tiene precio especial, ¿también junto premios por ir seguido?", "evidence": "no es acumulable con descuentos de convenio empresarial"}
+{"id": "e12", "question": "¿En qué parte de la prenda hacen la prueba antes de quitar una mancha?", "evidence": "se prueba el producto en una costura interna"}
+{"id": "e13", "question": "¿Qué temperatura usan para el tinto recién caído?", "evidence": "nunca con agua caliente"}
+{"id": "e14", "question": "¿Por qué lado de la tela aplican el producto para la grasa?", "evidence": "en el reverso de la tela"}
+{"id": "e15", "question": "¿En qué dirección limpian una raya de pluma?", "evidence": "desde el borde hacia el centro"}
+{"id": "e16", "question": "¿Qué tipo de producto quita el fierro de la ropa?", "evidence": "removedor ácido específico"}
+{"id": "e17", "question": "¿Toman fotos de mis blusas con dibujos antes de limpiarlas?", "evidence": "se fotografían antes del proceso"}
+{"id": "e18", "question": "¿Meten el cashmere a la secadora?", "evidence": "nunca entra a secadora de tambor"}
+{"id": "e19", "question": "¿Ustedes mismos limpian el cuero o lo mandan fuera?", "evidence": "taller externo especializado"}
+{"id": "e20", "question": "¿Tengo que estar ahí cuando revisan mi vestido de boda?", "evidence": "se revisan con el cliente presente"}
+{"id": "e21", "question": "¿Ponen al sol los bordados de Oaxaca para secarlos?", "evidence": "El secado es a la sombra"}
+{"id": "e22", "question": "¿Lavan los vestidos brillantes del lado de afuera?", "evidence": "se voltean al revés"}
+{"id": "e23", "question": "¿Checan mis bolsas del pantalón delante de mí?", "evidence": "frente al cliente"}
+{"id": "e24", "question": "¿La etiqueta con código aguanta el calor?", "evidence": "resiste solventes y 90 grados"}
+{"id": "e25", "question": "¿Qué datos de mi ropa quedan anotados al dejarla?", "evidence": "número de prendas, color, marca"}
+{"id": "e26", "question": "¿Llegan hasta San Sebastián Tutla?", "evidence": "San Sebastián Tutla"}
+{"id": "e27", "question": "Mi negocio tiene contrato con ustedes, ¿pagamos el traslado?", "evidence": "tienen envío incluido"}
+{"id": "e28", "question": "¿Qué pasa si no abro cuando llega el chofer?", "evidence": "se espera 10 minutos y se reagenda"}
+{"id": "e29", "question": "¿El repartidor acepta tarjeta?", "evidence": "terminal portátil"}
+{"id": "e30", "question": "¿Cuánto puede tardar de más mi pedido en temporada de aguaceros?", "evidence": "retrasar la ruta hasta dos horas"}
+{"id": "e31", "question": "Si reclamo una semana después, ¿todavía me pagan?", "evidence": "no se garantiza compensación"}
+{"id": "e32", "question": "¿Queda registrado qué empleado atendió la prenda dañada?", "evidence": "operador responsable"}
+{"id": "e33", "question": "¿Qué tipo de líquido usa la máquina de lavado en seco?", "evidence": "solvente de hidrocarburo"}
+{"id": "e34", "question": "¿Cada cuánto se destapa la coladera de las lavadoras?", "evidence": "filtro de pelusa del drenaje se limpia diario"}
+{"id": "e35", "question": "¿Con qué frecuencia vacían el filtro de la secadora?", "evidence": "después de cada carga sin excepción"}
+{"id": "e36", "question": "¿Qué hago si salta la válvula del generador de vapor?", "evidence": "se llama al técnico certificado"}
+{"id": "e37", "question": "¿Cada cuánto le dan el servicio mayor a los equipos?", "evidence": "cada seis meses con el proveedor"}
+{"id": "e38", "question": "¿Qué papel debe acompañar a cada envase de químico?", "evidence": "hoja de datos de seguridad impresa"}
+{"id": "e39", "question": "¿Con qué se tapa un charco de solvente?", "evidence": "material absorbente"}
+{"id": "e40", "question": "¿Quién coordina en mi turno si hay una emergencia?", "evidence": "cada turno tiene un brigadista asignado"}
+{"id": "e41", "question": "¿En cuánto tiempo regresan las sábanas al hotel?", "evidence": "La entrega es en un máximo de 24 horas"}
+{"id": "e42", "question": "¿Cuántos días tiene una empresa para liquidar su factura?", "evidence": "plazo de pago es de 15 días naturales"}
+{"id": "e43", "question": "¿Cuántas veces intentan limpiar una toalla antes de rechazarla?", "evidence": "después de dos tratamientos"}
+{"id": "e44", "question": "¿A qué hora entra el personal de la mañana?", "evidence": "matutino de 6:00 a 14:00"}
+{"id": "e45", "question": "¿En qué área empieza un empleado recién contratado?", "evidence": "La primera semana es en recepción y etiquetado"}
+{"id": "e46", "question": "¿Qué camisa se pone el equipo?", "evidence": "playera tipo polo con logotipo"}
+{"id": "e47", "question": "¿Qué artículos entran en el conteo semanal?", "evidence": "Se cuentan detergente, suavizante, solvente, ganchos"}
+{"id": "e48", "question": "¿Cuánto tarda en llegar el pedido de solvente?", "evidence": "tarda tres días hábiles en surtir"}
+{"id": "e49", "question": "¿De qué material son las bolsas donde entregan la ropa?", "evidence": "plástico reciclado"}
+{"id": "e50", "question": "¿Qué hacen con los productos vencidos?", "evidence": "Lo caducado se entrega al gestor de residuos"}
+{"id": "du01", "question": "¿Venden uniformes escolares?", "evidence": null}
+{"id": "du02", "question": "¿Lavan almohadas?", "evidence": null}
+{"id": "du03", "question": "¿Cuál es el teléfono de la sucursal Centro?", "evidence": null}
+{"id": "du04", "question": "¿Hacen limpieza de tapetes de coche?", "evidence": null}
+{"id": "du05", "question": "¿Tienen vacantes para planchadores?", "evidence": null}
+{"id": "du06", "question": "¿Desinfectan colchones?", "evidence": null}
+{"id": "du07", "question": "¿En qué año se fundó la tintorería?", "evidence": null}
+{"id": "du08", "question": "¿Lavan ropa de bebé con un detergente especial?", "evidence": null}
+{"id": "du09", "question": "¿Tienen lavandería de autoservicio?", "evidence": null}
+{"id": "du10", "question": "¿Pueden ir a planchar a mi casa?", "evidence": null}
+{"id": "du11", "question": "¿Cuál es la contraseña del wifi?", "evidence": null}
+{"id": "du12", "question": "¿Quién es el gerente de la sucursal Reforma?", "evidence": null}
+{"id": "du13", "question": "¿Lavan disfraces de botarga?", "evidence": null}
+{"id": "du14", "question": "¿Usan detergentes ecológicos?", "evidence": null}
+{"id": "du15", "question": "¿Qué marca de solvente usan?", "evidence": null}
